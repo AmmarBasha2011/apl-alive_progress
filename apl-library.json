@@ -1,0 +1,20 @@
+{
+  "name": "alive_progress",
+  "package": "alive-progress",
+  "version": "1.0.0",
+  "title": "مكتبة alive_progress — أشرطة التقدم للغة APL",
+  "description": "أشرطة التقدم. كلمات عربية للغة APL تلف حزمة alive_progress.",
+  "entry": "alive_progress_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alive-progress"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alive_progress"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alive_progress"
+}
