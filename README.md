@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة alive_progress للغة APL
 
 أشرطة التقدم. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alive_progress`.
